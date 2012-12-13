@@ -6,7 +6,7 @@
     * GSNOSITEMAP - Disable sitemap generation
     * GSSTYLE - Set an alternative style, eg. GSSTYLEWIDE
     * GSDEBUGINSTALL - Debugging, Prevent removal of install files for debugging installs
-    * GSSUPPRESSERRORS - reproduce previous GS beahvior ragarding php error supression
+    * GSSUPPRESSERRORS - reproduce previous GS behavior ragarding php error supression
 * Added Flush Cache link to settings to clear all caches
 * Sorted list now sort using natural sort, fixes file01,file10,file2
 * New plugin toggle handling, and speed improvements.
