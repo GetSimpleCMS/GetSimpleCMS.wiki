@@ -24,8 +24,35 @@
 * Plugins that need update are now styled more visibly'
 * Plugin tabs and sidemenus contain classes to style them, plugin_tab and plugin_sb respectively
 * **IMPORTANT CHANGES**
-    * admin css definitions moved from style.phg to css.php include, problematic if users changed style.php
-    * GS used to force php error suppression, GS will no longer do this unless GSSUPPRESSERRORS is set.
-
-
+    * admin css definitions moved from `style.php` to `css.php` include, problematic if users changed style.php
+    * GS used to force php error suppression, GS will no longer do this unless `GSSUPPRESSERRORS` is set.
+    * Plugins are no longer activated automatically upon installation
+* **BUGS FIXED**
+    * Fix for failed login ip whois lookup
+    * File manager / upload issues, IE fixes etc.
+    * Fix for various file traversal exploits on authenticated users
+        * filebrowser, uploads, downloads, deletefile
+    * executing php functions from url, Deprecated ajax.php
+    * Hidden templates showing up eg. `.filename`
+    * bad API results get returned and not filtered
+    * Components with empty content are removed
+    * Uploads column headers in debug mode swapped
+    * Cannot set user timezone if strict php mode, corrupt nonces
+    * Mysterious broken logins issue
+    * Creating page without a title deletes the content
+    * Child page can set self as parent
+    * Changing name of component doesn't focus the input
+    * Site name encoding in backend and frontend
+    * XSS on archive.php
+    * Archive Backups not working on Windows hosts
+    * Fix $kill notices on install.php
+    * Fix for multiple plugin read xml
+    * Plugins should not be automatically enabled
+    * Remove GS version number from admin login
+    * autosave using milliseconds not seconds for timing
+    * theme editor missing wrapper
+    * Health Check version is missing when upgrade available
+    * Upload throwing a get 404 error asset load
+    * Auto Save saves slug changes as they occur if set too fast.
+    * Version check in javascript
 
