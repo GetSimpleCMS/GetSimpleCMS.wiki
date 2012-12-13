@@ -31,7 +31,7 @@
     * Fix for failed login ip whois lookup
     * File manager / upload issues, IE fixes etc.
     * Fix for various file traversal exploits on authenticated users
-        * filebrowser, uploads, downloads, deletefile
+        * filebrowser, uploads, downloads, deletefile, themeedit
     * executing php functions from url, Deprecated ajax.php
     * Hidden templates showing up eg. `.filename`
     * bad API results get returned and not filtered
