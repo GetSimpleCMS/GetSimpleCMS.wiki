@@ -7,9 +7,9 @@ Make a copy of the local (up-to-date) folder that houses the GetSimple? developm
 
 Download and run NoSVN.exe on that folder. This executable gets rid of all the SVN specific files that do not need to be included in the download.
 
-Zip up that folder with the name format: GetSimple_X.XB_rXXX.zip
+Zip up that folder with the name format: `GetSimple_X.XB_rXXX.zip`
 
-Upload this new zip file to the downloads section of our Google Code project using the same naming convention: GetSimple X.X Beta - rXXX. Give this new download two new labels: 'Beta' & 'Featured'
+Upload this new zip file to the downloads section of our Google Code project using the same naming convention: `GetSimple X.X Beta - rXXX`. Give this new download two new labels: 'Beta' & 'Featured'
 
 We now need to get rid of the old beta download. Go to that particular file and click 'Delete download'. It will ask you to confirm your deletion, but instead of deleting just mark it as 'depreciated'.
 
