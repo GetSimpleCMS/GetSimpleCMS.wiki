@@ -6,7 +6,7 @@ Instructions for when you want to replace the 'Beta' download with a newer versi
 ## Steps
 Make a copy of the local (up-to-date) folder that houses the GetSimple? development version on your computer.
 
-Download and run NoSVN.exe on that folder. This executable gets rid of all the SVN specific files that do not need to be included in the download.
+Download and run [NoSVN.exe](http://code.google.com/p/get-simple-cms/downloads/list) on that folder. This executable gets rid of all the SVN specific files that do not need to be included in the download.
 
 Zip up that folder with the name format: `GetSimple_X.XB_rXXX.zip`
 
