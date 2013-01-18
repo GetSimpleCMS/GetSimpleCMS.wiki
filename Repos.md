@@ -1,0 +1,21 @@
+GetSimple CMS Repos
+
+### GetSimpleCMS
+Main GetSimple CMS
+* master - active development branch
+* stable - latest stable release
+* hotfixes - hotfixes for latest stable release
+
+### GS_Configs
+Configurations for getsimpleCMS
+* nginx - nginx configurations
+* IIS - IIS configurations
+
+### GS_LANGS
+Language Files for GetSimpleCMS
+
+### GS_unit_tests
+Unit tests for GetSimpleCMS
+These will be organized unit tests form actual unit tests to tester plugins.
+
+
