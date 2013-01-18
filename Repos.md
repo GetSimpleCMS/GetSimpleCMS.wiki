@@ -17,5 +17,9 @@ Language Files for GetSimpleCMS
 ### GS_unit_tests
 Unit tests for GetSimpleCMS
 These will be organized unit tests form actual unit tests to tester plugins.
+* plugins
+* phpunit
+* scripts
+
 
 
