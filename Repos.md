@@ -10,6 +10,7 @@ Main GetSimple CMS
 Configurations for getsimpleCMS
 * nginx - nginx configurations
 * IIS - IIS configurations
+* Zeus - Zeus Server configurations 
 
 ### GS_LANGS
 Language Files for GetSimpleCMS
