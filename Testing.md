@@ -8,7 +8,7 @@ Install as you would a normal install, these will just have some harmless extra 
 ***
 **New Dependancies** [Download](https://github.com/GetSimpleCMS/GetSimpleCMS/archive/feature_newependancies.zip)
 
-*Current dev branch with updated versions of all dependancies, ckeditor, codemirror, jcrop, uploadify*
+*Current dev branch with updated versions of all dependancies; ckeditor, codemirror, jcrop, uploadify*
 
 *see https://github.com/GetSimpleCMS/GetSimpleCMS/issues/341*
 ***
