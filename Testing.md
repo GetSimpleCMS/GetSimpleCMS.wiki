@@ -1,6 +1,6 @@
 We need testers to help us QA our releases.
 
-If you are interested you can help out by testing these future released for bugs new feature functionality.
+If you are interested you can help out by testing these future releases for bugs and new feature functionality.
 
 Install as you would a normal install, these will just have some harmless extra svn related files in them.
 
