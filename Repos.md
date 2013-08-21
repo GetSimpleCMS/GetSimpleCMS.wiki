@@ -2,9 +2,10 @@ GetSimple CMS Repos
 
 ### GetSimpleCMS
 Main GetSimple CMS
-* master - active development branch
+* master - active development branch for next major version
 * stable - latest stable release
 * hotfixes - hotfixes for latest stable release
+* release - next minor version release and beta releases
 
 ### GS_Configs
 Configurations for getsimpleCMS
