@@ -17,4 +17,6 @@ is now passionately supported and developed by a loving community.
 ### Pages ###
 [Change Log](https://github.com/GetSimpleCMS/GetSimpleCMS/wiki/Release-Notes)
 
-[Testing](https://github.com/GetSimpleCMS/GetSimpleCMS/wiki/testing)
+[Testing Information](https://github.com/GetSimpleCMS/GetSimpleCMS/wiki/testing)
+
+[Repos] (https://github.com/GetSimpleCMS/GetSimpleCMS/wiki/repos)
