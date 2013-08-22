@@ -2,10 +2,10 @@ GetSimple CMS Repos
 
 ### GetSimpleCMS
 Main GetSimple CMS
-* master - active development branch for next major version
-* stable - latest stable release
-* hotfixes - hotfixes for latest stable release
-* release - next minor version release and beta releases
+* [master](https://github.com/GetSimpleCMS/GetSimpleCMS/tree/master) - active development branch for next major version
+* [stable](https://github.com/GetSimpleCMS/GetSimpleCMS/tree/stable) - latest stable release
+* [hotfixes](https://github.com/GetSimpleCMS/GetSimpleCMS/tree/hotfixes) - hotfixes for latest stable release
+* [develop](https://github.com/GetSimpleCMS/GetSimpleCMS/tree/develop) - next minor version release and beta releases
 
 ### GS_Configs
 Configurations for getsimpleCMS
@@ -22,6 +22,5 @@ These will be organized unit tests from actual unit tests to tester plugins.
 * plugins
 * phpunit
 * scripts
-
 
 
