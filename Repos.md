@@ -13,7 +13,7 @@ Configurations for getsimpleCMS
 * IIS - IIS configurations
 * Zeus - Zeus Server configurations 
 
-### [GS_LANGS] (https://github.com/GetSimpleCMS/GG_LANGS)
+### [GS_LANGS] (https://github.com/GetSimpleCMS/GS_LANGS)
 Language Files for GetSimpleCMS
 
 ### [GS_unit_tests] (https://github.com/GetSimpleCMS/GS_unit_tests)
@@ -22,4 +22,3 @@ These will be organized unit tests from actual unit tests to tester plugins.
 * plugins
 * phpunit
 * scripts
-
