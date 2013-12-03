@@ -29,9 +29,9 @@ Install as you would a normal install, these will just have some harmless extra 
 *Stable with cke patch*
 ***
 
-**Master feature_587 new uploader dropzone**
+**feature_587 new uploader**
 [Download](https://github.com/GetSimpleCMS/GetSimpleCMS/archive/feature_587.zip)
 
-*feature_587 new uploader*
+*New uploader replaces uploadify, using dropzone.js*
 ***
 
