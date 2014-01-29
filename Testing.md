@@ -23,7 +23,7 @@ Install as you would a normal install, these will just have some harmless extra 
 *Latest stable release*
 ***
 
-**Stable patched to ckeditor to 4.1**
+**Stable patched to ckeditor to 4.3.2**
 [Download](https://github.com/GetSimpleCMS/GetSimpleCMS/archive/patch_cke.zip)
 
 *Stable with cke patch*
