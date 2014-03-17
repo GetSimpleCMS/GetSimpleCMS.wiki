@@ -1,3 +1,7 @@
+### Current Changelog (v3.2.2+)
+[https://github.com/GetSimpleCMS/GetSimpleCMS/releases](https://github.com/GetSimpleCMS/GetSimpleCMS/releases)
+
+### Older Changelogs
 ### v3.2.0
 
 * **New config directives**
