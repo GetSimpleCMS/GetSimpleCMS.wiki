@@ -5,7 +5,6 @@ Main GetSimple CMS
 * [master](https://github.com/GetSimpleCMS/GetSimpleCMS/tree/master) - active development branch for next major version
 * [stable](https://github.com/GetSimpleCMS/GetSimpleCMS/tree/stable) - latest stable release
 * [hotfixes](https://github.com/GetSimpleCMS/GetSimpleCMS/tree/hotfixes) - hotfixes for latest stable release
-* [develop](https://github.com/GetSimpleCMS/GetSimpleCMS/tree/develop) - next minor version release and beta releases
 
 ### [GS_Configs](https://github.com/GetSimpleCMS/GS_configs)
 Configurations for getsimpleCMS
