@@ -24,14 +24,9 @@ Install as you would a normal install, these will just have some harmless extra 
 ***
 
 **Stable patched to ckeditor to 4.3.2**
-[Download](https://github.com/GetSimpleCMS/GetSimpleCMS/archive/patch_cke.zip)
+[Download](https://github.com/GetSimpleCMS/GetSimpleCMS/archive/stable_cke.zip)
 
 *Stable with cke patch*
 ***
 
-**feature_587 new uploader**
-[Download](https://github.com/GetSimpleCMS/GetSimpleCMS/archive/feature_587.zip)
-
-*New uploader replaces uploadify, using dropzone.js*
-***
 
