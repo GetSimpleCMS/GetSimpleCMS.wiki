@@ -24,7 +24,7 @@ Install as you would a normal install, these will just have some harmless extra 
 ***
 
 **Stable patched to ckeditor to 4.3.2**
-[Download](https://github.com/GetSimpleCMS/GetSimpleCMS/archive/stable_cke.zip)
+[Download](https://github.com/GetSimpleCMS/GetSimpleCMS/archive/stable_cke_4.3.2.zip)
 
 *Stable with cke patch*
 ***
