@@ -12,13 +12,13 @@ Install as you would a normal install, these will just have some harmless extra 
 ***
 
 **Current Beta**
-[Download](https://github.com/GetSimpleCMS/GetSimpleCMS/archive/hotfixes.zip)
+[Download](https://linkify.me/hD9hOlk)
 
 *Latest changes for the next minor release*
 ***
 
 **Current Stable**
-[Download](https://github.com/GetSimpleCMS/GetSimpleCMS/archive/stable.zip)
+[Download](https://linkify.me/hD9hOlk)
 
 *Latest stable release*
 ***
